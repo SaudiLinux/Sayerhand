@@ -1,0 +1,72 @@
+# Silver-hand Requirements
+# Advanced Ethical Penetration Testing Platform
+# Developer: SayerLinux
+# Email: SayerLinux1@gmail.com
+
+# ═══════════════════════════════════════════════════════════════
+# Core Dependencies
+# ═══════════════════════════════════════════════════════════════
+requests>=2.28.0          # HTTP library for web requests
+python-nmap>=0.7.1        # Python wrapper for nmap
+dnspython>=2.2.0          # DNS toolkit
+beautifulsoup4>=4.11.0    # HTML/XML parsing
+reportlab>=3.6.0          # PDF generation
+colorama>=0.4.5           # Cross-platform colored terminal text
+rich>=12.0.0              # Rich text and beautiful formatting
+
+# ═══════════════════════════════════════════════════════════════
+# Stealth & Ghost Mode Dependencies
+# ═══════════════════════════════════════════════════════════════
+PySocks>=1.7.1            # SOCKS proxy support (Tor)
+urllib3>=1.26.0           # HTTP client with proxy support
+requests[socks]>=2.28.0   # Requests with SOCKS support
+cryptography>=3.4.8       # Cryptographic recipes and primitives
+pycryptodome>=3.14.0      # Self-contained cryptographic library
+
+# ═══════════════════════════════════════════════════════════════
+# Network Scanning & Reconnaissance
+# ═══════════════════════════════════════════════════════════════
+scapy>=2.4.5              # Packet manipulation library
+netaddr>=0.8.0            # Network address manipulation
+ipwhois>=1.2.0            # IP WHOIS lookup
+shodan>=1.25.0            # Shodan API client (optional)
+
+# ═══════════════════════════════════════════════════════════════
+# Web Application Testing
+# ═══════════════════════════════════════════════════════════════
+lxml>=4.8.0               # XML and HTML processing
+html5lib>=1.1             # HTML parser based on WHATWG spec
+mechanize>=0.4.8          # Stateful programmatic web browsing
+
+# ═══════════════════════════════════════════════════════════════
+# Reporting & Data Processing
+# ═══════════════════════════════════════════════════════════════
+jinja2>=3.1.0             # Templating engine
+openpyxl>=3.0.9           # Excel file handling
+xlsxwriter>=3.0.3         # Excel file creation
+pandas>=1.4.0             # Data manipulation and analysis
+matplotlib>=3.5.0         # Plotting library
+
+# ═══════════════════════════════════════════════════════════════
+# System & Utility
+# ═══════════════════════════════════════════════════════════════
+psutil>=5.9.0             # Process and system utilities
+pywin32>=227; platform_system=="Windows"  # Windows extensions
+pexpect>=4.8.0; platform_system!="Windows"  # Pseudo-terminal control
+
+# ═══════════════════════════════════════════════════════════════
+# Development & Testing (Optional)
+# ═══════════════════════════════════════════════════════════════
+pytest>=7.0.0             # Testing framework
+pytest-cov>=3.0.0         # Coverage plugin for pytest
+black>=22.0.0             # Code formatter
+flake8>=4.0.0             # Style guide enforcement
+
+# ═══════════════════════════════════════════════════════════════
+# Installation Notes:
+# ═══════════════════════════════════════════════════════════════
+# 1. Install all dependencies: pip install -r requirements.txt
+# 2. For Tor support: Install Tor Browser or Tor service
+# 3. For Windows: Some dependencies may require Visual C++ Build Tools
+# 4. For Linux: Install python3-dev package before pip install
+# ═══════════════════════════════════════════════════════════════
